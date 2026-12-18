@@ -30,6 +30,8 @@ All deadlines are at 23:59 AoE (Anywhere on Earth). Submissions go through the I
 | Getnet Demil | University of Oulu, Finland |
 | Farhan Humayun | University of Turku, Finland |
 
+Organized by the [Mourad Oussalah Research Group](https://mourad-team.github.io/) at the University of Oulu, with partners from the University of Turku and RISE.
+
 Supported by the [Digital Water Flagship](https://digitalwaters.fi/) and [Climate AI Nordics](https://climateainordics.com/).
 
 ## About this repository
